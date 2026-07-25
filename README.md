@@ -19,8 +19,6 @@ Rock your finances with this expense tracker. Whether you're tracking gear inves
 
 * **Framework:** Flutter
 * **Language:** Dart
-* **Architecture:** [Insert your state management, e.g., Provider / Riverpod / BLOC]
-* **Local Database:** [Insert your database, e.g., Hive / SQLite / SharedPreferences]
 
 ## 🚀 Getting Started
 
