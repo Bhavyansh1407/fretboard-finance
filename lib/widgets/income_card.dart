@@ -3,7 +3,7 @@ import '../models/expense.dart';
 
 class IncomeCard extends StatelessWidget {
   final Income income;
-  final VoidCallback onDelete;-
+  final VoidCallback onDelete;
 
   const IncomeCard({super.key, required this.income, required this.onDelete});
 
@@ -32,7 +32,7 @@ class IncomeCard extends StatelessWidget {
             vertical: 8,
           ),
           leading: CircleAvatar(
-            backgroundColor:const Color.fromARGB(255, 211, 209, 205),
+            backgroundColor: const Color.fromARGB(255, 211, 209, 205),
             child: Icon(
               incomeIcons[income.source] ?? Icons.attach_money,
               color: const Color(0xFF06D6A0),
